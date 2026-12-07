@@ -1,10 +1,11 @@
 # Pick It Up
 
-A Python-based ordering and pickup reservation system for local shops and restaurants.
+A ordering and pickup reservation system for local shops and restaurants.
+Coding language: Python
 
 ## About the Project
 
-Pick It Up is a console-based application designed to help customers order products and meals in advance, schedule pickup times, and reduce unnecessary waiting in queues. It also provides businesses with tools to manage their products and view orders, while administrators manage the platform.
+Pick It Up is a application designed to help customers order products and meals in advance, schedule pickup times, and reduce unnecessary waiting in queues. It also provides businesses with tools to manage their products, view orders and control them, while administrators manage the platform.
 
 The project demonstrates Object-Oriented Programming (OOP) through a practical ordering system with three user roles: Customer, Business, and Administrator.
 
@@ -12,25 +13,25 @@ The project demonstrates Object-Oriented Programming (OOP) through a practical o
 
 ### Customer
 - Create an account and log in.
-- Browse shops, restaurants, products, and meals.
-- Add products to the shopping cart and remove them.
-- Apply percentage-based promo codes.
-- Place immediate orders or schedule same-day pickup.
+- Search for shops, restaurants, products, and meals.
+- Add products to the shopping cart or remove unnecessary ones.
+- Apply promo codes.
+- Place orders to pick up now or schedule pickup.
 - View estimated preparation and pickup times.
 - View order history and cancel active orders.
-- Submit requests to customer support.
+- Contact support if something is wrong.
 
 ### Business
 - Log in using an administrator-created account.
 - View, add, and remove products or meals.
 - Set product prices and meal categories.
-- View orders associated with the business.
+- View orders related to your business.
 - View business and owner information.
 
 ### Administrator
 - Create and remove business accounts.
 - View and remove customer accounts.
-- View and add promotional codes.
+- View and add promo codes.
 - Review customer support requests.
 - View all customer orders.
 - Monitor the total value of non-cancelled orders.
@@ -40,7 +41,7 @@ The project demonstrates Object-Oriented Programming (OOP) through a practical o
 Customers select products, review their cart, optionally apply a promo code, and choose a pickup option:
 
 - **Order now (ASAP):** The pickup time is calculated automatically.
-- **Scheduled pickup:** Customers select a time later on the same day. The system validates the time against the estimated preparation duration.
+- **Scheduled pickup:** Customers select a time later on the same day. The system compares the time against the estimated preparation duration.
 
 Products have a default preparation time of 10 minutes, while meals have a default of 15 minutes. The estimated preparation time is the longest preparation time in the cart plus two minutes for each additional distinct cart item.
 
@@ -69,7 +70,7 @@ No third-party Python packages are required.
 
 - `models/` — Core entities, shopping cart, orders, promo codes, and terminal colors.
 - `services/` — Order processing, preparation time estimation, and cancellation logic.
-- `users/` — Base user class and role-specific classes.
+- `users/` — Base user class and role classes.
 - `main.py` — Application entry point, authentication, and interactive menus.
 
 ## Installation and Usage
@@ -114,13 +115,13 @@ Demo promo code: `WELCOME10` (10% discount).
 
 ## Current Limitations
 
-This is an educational prototype, not a production ordering platform. Data is stored in memory and resets when the application restarts. Authentication uses plain-text passwords, and there is no database, payment processing, or network synchronization. The current cart is not restricted to a single shop or restaurant. Promo code removal also has a known implementation issue.
+This is an educational prototype, not a production ordering platform. Data is stored in memory and resets when the app restarts. Authentication uses plain-text passwords, and there is no database, payment processing, or online synchronization. The current cart is not restricted to a single shop or restaurant. Promo code removal also has a known implementation issue.
 
 ## Development Team
 
 - Sardorbek Alimkulov
 - Abdumumin Alijonov
-- Muhammadamin Isroilov
+- Muhammad Amin Isroilov
 - Abduvoris Shobilolov
 - Oybekjon Fayzullayev
 - Azizxon Shamsiyev
